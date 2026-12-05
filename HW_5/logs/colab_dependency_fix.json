@@ -1,0 +1,28 @@
+{
+  "executed": true,
+  "executed_notebook": "notebooks/RoseTTAFold2.ipynb",
+  "runtime_version": "2026.07",
+  "python": "3.12.13",
+  "gpu": "Tesla T4",
+  "numpy": "1.26.4",
+  "pytorch": "2.4.0+cu124",
+  "dgl": "2.4.0+cu124",
+  "changes": [
+    "Added Environment installation and DGL CUDA preflight cell",
+    "Added session restart guard to setup",
+    "Replaced obsolete DGL installation with verified official dglteam CUDA package",
+    "Added sequential official checkpoint download and SHA256 verification before setup"
+  ],
+  "prediction_parameters_unchanged": true,
+  "gpu_execution_tested": true,
+  "checkpoint_fix_gpu_execution_tested": true,
+  "dgl_url": "https://conda.anaconda.org/dglteam/label/th24_cu124/linux-64/dgl-2.4.0.th24.cu124-py312_0.tar.bz2",
+  "dgl_sha256": "0267a1a7cfb7fa1dde5cd5a2e378427ee002288318fbbf26332f63afa8c867a8",
+  "checkpoint_source_url": "https://files.ipd.uw.edu/dimaio/RF2_apr23.tgz",
+  "checkpoint_member": "weights/RF2_apr23.pt",
+  "checkpoint_size": 1177771785,
+  "checkpoint_sha256": "95201efd99fb74acba89f8644b387238e68fec6218e8312ac7723ffc4f899d86",
+  "checkpoint_checksum_verified_in_colab": true,
+  "prediction_succeeded": true,
+  "downloaded_archive": "colab_results/HW5_RF2_colab_X1_28658.zip"
+}

@@ -1,0 +1,36 @@
+2026-12-05 06:07:44,686 Running on GPU
+2026-12-05 06:07:45,114 Found 5 citations for tools or databases
+2026-12-05 06:07:45,115 Query 1/1: HW5_AF2_colab_28658 (length 100)
+2026-12-05 06:07:50,834 Setting max_seq=512, max_extra_seq=1119
+2026-12-05 06:08:34,335 alphafold2_ptm_model_1_seed_000 recycle=0 pLDDT=73.9 pTM=0.459
+2026-12-05 06:08:39,880 alphafold2_ptm_model_1_seed_000 recycle=1 pLDDT=78.2 pTM=0.535 tol=1.28
+2026-12-05 06:08:45,499 alphafold2_ptm_model_1_seed_000 recycle=2 pLDDT=78.4 pTM=0.532 tol=0.344
+2026-12-05 06:08:51,182 alphafold2_ptm_model_1_seed_000 recycle=3 pLDDT=77.6 pTM=0.517 tol=0.369
+2026-12-05 06:08:51,183 alphafold2_ptm_model_1_seed_000 took 51.3s (3 recycles)
+2026-12-05 06:08:57,061 alphafold2_ptm_model_2_seed_000 recycle=0 pLDDT=74.6 pTM=0.5
+2026-12-05 06:09:02,893 alphafold2_ptm_model_2_seed_000 recycle=1 pLDDT=76.2 pTM=0.535 tol=1.09
+2026-12-05 06:09:08,836 alphafold2_ptm_model_2_seed_000 recycle=2 pLDDT=75.2 pTM=0.525 tol=0.39
+2026-12-05 06:09:14,922 alphafold2_ptm_model_2_seed_000 recycle=3 pLDDT=73.9 pTM=0.511 tol=0.61
+2026-12-05 06:09:14,923 alphafold2_ptm_model_2_seed_000 took 23.6s (3 recycles)
+2026-12-05 06:09:21,111 alphafold2_ptm_model_3_seed_000 recycle=0 pLDDT=69.9 pTM=0.372
+2026-12-05 06:09:27,298 alphafold2_ptm_model_3_seed_000 recycle=1 pLDDT=71.9 pTM=0.38 tol=0.666
+2026-12-05 06:09:33,526 alphafold2_ptm_model_3_seed_000 recycle=2 pLDDT=67.2 pTM=0.362 tol=0.929
+2026-12-05 06:09:39,659 alphafold2_ptm_model_3_seed_000 recycle=3 pLDDT=66.9 pTM=0.375 tol=0.842
+2026-12-05 06:09:39,660 alphafold2_ptm_model_3_seed_000 took 24.7s (3 recycles)
+2026-12-05 06:09:45,868 alphafold2_ptm_model_4_seed_000 recycle=0 pLDDT=81.5 pTM=0.551
+2026-12-05 06:09:51,873 alphafold2_ptm_model_4_seed_000 recycle=1 pLDDT=82.8 pTM=0.566 tol=0.721
+2026-12-05 06:09:57,775 alphafold2_ptm_model_4_seed_000 recycle=2 pLDDT=82.6 pTM=0.561 tol=0.331
+2026-12-05 06:10:03,607 alphafold2_ptm_model_4_seed_000 recycle=3 pLDDT=82.3 pTM=0.556 tol=0.255
+2026-12-05 06:10:03,609 alphafold2_ptm_model_4_seed_000 took 23.9s (3 recycles)
+2026-12-05 06:10:09,575 alphafold2_ptm_model_5_seed_000 recycle=0 pLDDT=69.7 pTM=0.413
+2026-12-05 06:10:15,367 alphafold2_ptm_model_5_seed_000 recycle=1 pLDDT=74.6 pTM=0.469 tol=1.1
+2026-12-05 06:10:21,186 alphafold2_ptm_model_5_seed_000 recycle=2 pLDDT=72.9 pTM=0.452 tol=0.438
+2026-12-05 06:10:27,036 alphafold2_ptm_model_5_seed_000 recycle=3 pLDDT=73.2 pTM=0.448 tol=0.371
+2026-12-05 06:10:27,037 alphafold2_ptm_model_5_seed_000 took 23.3s (3 recycles)
+2026-12-05 06:10:27,130 reranking models by 'plddt' metric
+2026-12-05 06:10:27,130 rank_001_alphafold2_ptm_model_4_seed_000 pLDDT=82.3 pTM=0.556
+2026-12-05 06:10:27,131 rank_002_alphafold2_ptm_model_1_seed_000 pLDDT=77.6 pTM=0.517
+2026-12-05 06:10:27,131 rank_003_alphafold2_ptm_model_2_seed_000 pLDDT=73.9 pTM=0.511
+2026-12-05 06:10:27,131 rank_004_alphafold2_ptm_model_5_seed_000 pLDDT=73.2 pTM=0.448
+2026-12-05 06:10:27,131 rank_005_alphafold2_ptm_model_3_seed_000 pLDDT=66.9 pTM=0.375
+2026-12-05 06:10:28,209 Done

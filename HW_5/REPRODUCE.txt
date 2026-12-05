@@ -1,0 +1,51 @@
+Повторный запуск и проверка
+
+1. Предсказания
+
+В notebooks/ сохранены выполненные Google Colab notebooks с выводами.
+В colab_results/ находятся исходные скачанные ноутбуки и ZIP-архивы.
+Полная распакованная выдача находится в predictions/.
+
+AlphaFold2: MMseqs2 UniRef + environmental, без шаблонов,
+alphafold2_ptm, 5 моделей, 3 рецикла, seed 0, без Amber.
+Для сравнения выбрана model_4 с rank_001 по pLDDT.
+
+RoseTTAFold2: RF2_apr23, MMseqs2, max_msa 256, 6 рециклов,
+одна модель, seed 0, use_mlm=False, use_dropout=False,
+sym=X, order=1, msa_concat_mode=diag.
+
+Для RoseTTAFold2 в Colab использован runtime 2026.07 с Python 3.12,
+T4, numpy 1.26.4, torch 2.4.0+cu124, DGL 2.4.0+cu124.
+Установку и проверку CUDA выполняет ячейка Environment.
+После первоначальной установки пакетов требуется Restart session,
+затем повторный запуск с Environment. Ячейка RF2_apr23 weights
+последовательно загружает официальный архив и проверяет checkpoint
+по SHA256 перед setup. Ее код также сохранен в scripts/.
+Многогигабайтные веса в домашнее задание не включены.
+
+2. Выравнивание
+
+Загрузить predictions/RoseTTAFold2.pdb и predictions/AlphaFold2.pdb
+на https://www.rcsb.org/alignment. Выбрать jCE и Chain A для обеих
+моделей, Assembly 1 при наличии соответствующего поля.
+Сохранить Export / Download All. Исходная выдача выполненного
+расчета уже находится в alignment/rcsb_export/.
+
+3. Анализ и PyMOL
+
+Нужны Python 3, numpy, matplotlib, PyMOL 2.5.0.
+Из папки HW_5:
+python3 scripts/analyze_alignment.py
+pymol -cq scripts/render_alignment.py
+
+Для отчета также нужен reportlab:
+python3 scripts/make_report.py
+
+analyze_alignment.py берет пары из sequence_alignment.regions
+полного ответа RCSB. Это учитывает пропуски структурного выравнивания.
+Скрипт проверяет последовательность, число пар, идентичность и RMSD.
+В экспортированном PDB и сессии сохраняется матрица RCSB;
+независимая оптимальная подгонка используется только для проверки.
+
+Для просмотра готовой работы повторный расчет не требуется.
+Открыть report.pdf, notebooks/ и visualization/jce_alignment.pse.

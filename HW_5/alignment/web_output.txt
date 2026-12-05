@@ -1,0 +1,34 @@
+Compare Protein Structures
+	Entry	Chain	RMSD	TM-score	Identity	Aligned Residues	Sequence Length	Modeled Residues
+	RoseTTAFold2.pdb	A	-	-	-	-	100	100
+	AlphaFold2.pdb	A	3.11	0.63	91%	88	100	100
+Sequence Alignment in 3D
+Export
+Copy Link
+Atom/Coarse Element
+Residue
+Chain
+Entity
+Model
+Operator
+Structure/Shape
+Atom/Coarse Element Instances
+Residue Instances
+Chain Instances
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+RoseTTAFold2.pdb.A
+MVSQVLQLLRQGVWAALTGGWYHDPE
+QSKFTNSCHLYLWLFLLLLPLALHLAFPPNAIIVFFYCSAVTIFFTIIKLVSYRLHLMFDKGEVIQQKPSRKEE
+AlphaFold2.pdb.A
+SQVLQLLRQGVWAA
+LTGGWYHDPEQSKFTNSCHLYLWLFLLLLPLALHLAFPPNAIIVFFYCSAVTIFFTIIKLVSYRLHLMFDKGEVIQ

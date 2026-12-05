@@ -1,0 +1,76 @@
+{
+  "RoseTTAFold2": [
+    {
+      "type": "L",
+      "begin": 1,
+      "end": 1
+    },
+    {
+      "type": "H",
+      "begin": 2,
+      "end": 18
+    },
+    {
+      "type": "L",
+      "begin": 19,
+      "end": 28
+    },
+    {
+      "type": "H",
+      "begin": 29,
+      "end": 52
+    },
+    {
+      "type": "L",
+      "begin": 53,
+      "end": 56
+    },
+    {
+      "type": "H",
+      "begin": 57,
+      "end": 86
+    },
+    {
+      "type": "L",
+      "begin": 87,
+      "end": 100
+    }
+  ],
+  "AlphaFold2": [
+    {
+      "type": "L",
+      "begin": 1,
+      "end": 1
+    },
+    {
+      "type": "H",
+      "begin": 2,
+      "end": 18
+    },
+    {
+      "type": "L",
+      "begin": 19,
+      "end": 28
+    },
+    {
+      "type": "H",
+      "begin": 29,
+      "end": 52
+    },
+    {
+      "type": "L",
+      "begin": 53,
+      "end": 56
+    },
+    {
+      "type": "H",
+      "begin": 57,
+      "end": 90
+    },
+    {
+      "type": "L",
+      "begin": 91,
+      "end": 100
+    }
+  ]
+}

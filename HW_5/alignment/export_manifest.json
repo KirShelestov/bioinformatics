@@ -1,0 +1,31 @@
+{
+  "rcsb_ticket": "f524ccb2-5598-489f-bb3e-51b9bce06543",
+  "export": "Export / Download All",
+  "files": [
+    {
+      "file": "AlphaFold2.pdb.A.cif",
+      "size_bytes": 62367,
+      "sha256": "e2f0c992fee1ec6d1e80b1c277a7192540b8fb88e6296afa447e91ad0063ec3a"
+    },
+    {
+      "file": "RoseTTAFold2.pdb.A.cif",
+      "size_bytes": 127227,
+      "sha256": "769c3477d48d06b5711254c11efe2c0c8583713ea6afc141a6c3f9ffc2ef5db1"
+    },
+    {
+      "file": "sequence_alignment_2026-12-5-14-46-46.fasta",
+      "size_bytes": 223,
+      "sha256": "b395a774bd1b634dcbc7ba8312199654023da70fa254b9bf5b048f52c1174e7b"
+    },
+    {
+      "file": "structures_2026-12-5-14-46-46.zip",
+      "size_bytes": 46988,
+      "sha256": "f786d283473c8bf5549f27dd9fe7ac694f6c862e28f0b2738b337a8a10ace655"
+    },
+    {
+      "file": "transformation_matrices_2026-12-5-14-46-46.json",
+      "size_bytes": 438,
+      "sha256": "8bc6f6a2fe57be6b81136065c94a514b88349d6fc1bc9631c529b3a98095f619"
+    }
+  ]
+}

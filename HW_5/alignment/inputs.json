@@ -1,0 +1,14 @@
+[
+  {
+    "file": "predictions/RoseTTAFold2.pdb",
+    "sha256": "87b010102131e48bccfd80fee6d9d50e240fab14bacfe5187ea7655be98c704f",
+    "chain": "A",
+    "assembly": "1 (single monomer)"
+  },
+  {
+    "file": "predictions/AlphaFold2.pdb",
+    "sha256": "2dfdda34178b081548691709756b923bb935070be2822518f66c36153e4c7280",
+    "chain": "A",
+    "assembly": "1 (single monomer)"
+  }
+]

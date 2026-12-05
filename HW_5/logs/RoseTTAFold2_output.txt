@@ -1,0 +1,38 @@
+Python: 3.12.13
+Packages: {'numpy': '1.26.4', 'torch': '2.4.0+cu124', 'dgl': '2.4.0+cu124'}
+Restart required: False
+GPU: Tesla T4
+DGL CUDA check: OK
+
+Weights OK: /content/RF2_apr23.pt 1177771785 bytes
+
+compile RoseTTAFold2
+CPU times: user 9.15 s, sys: 725 ms, total: 9.88 s
+Wall time: 9.99 s
+
+jobname: HW5_RF2_colab_X1_28658
+lengths: [100]
+getting unpaired MSA
+
+PENDING:   0%|          | 0/150 [elapsed: 00:00 remaining: ?]ERROR:colabfold_utils:Sleeping for 6s. Reason: PENDING
+RUNNING:   4%|▍         | 6/150 [elapsed: 00:06 remaining: 02:34]ERROR:colabfold_utils:Sleeping for 10s. Reason: RUNNING
+RUNNING:  11%|█         | 16/150 [elapsed: 00:17 remaining: 02:22]ERROR:colabfold_utils:Sleeping for 7s. Reason: RUNNING
+COMPLETE: 100%|██████████| 150/150 [elapsed: 00:25 remaining: 00:00]
+
+N=319 L=100
+
+/content/RoseTTAFold2/network/predict.py:509: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(True):
+
+recycle 0 plddt 0.770 pae 9.938 rmsd 22.271
+recycle 1 plddt 0.773 pae 9.852 rmsd 1.685
+recycle 2 plddt 0.769 pae 9.852 rmsd 0.504
+recycle 3 plddt 0.767 pae 9.805 rmsd 0.456
+recycle 4 plddt 0.768 pae 9.750 rmsd 0.262
+recycle 5 plddt 0.758 pae 10.078 rmsd 0.213
+recycle 6 plddt 0.763 pae 9.922 rmsd 0.171
+runtime=14.15 vram=0.63
+
+
+
+

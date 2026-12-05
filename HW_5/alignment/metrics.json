@@ -1,0 +1,51 @@
+{
+  "sequence_length": 100,
+  "method": "jCE",
+  "rcsb_scores": {
+    "sequence-similarity": 0.92,
+    "similarity-score": 346.19,
+    "RMSD": 3.11,
+    "sequence-identity": 0.91,
+    "TM-score": 0.63
+  },
+  "aligned_ca_pairs": 88,
+  "coverage_percent": [
+    88,
+    88
+  ],
+  "verified_ca_rmsd_angstrom": 3.105640175145424,
+  "ca_rmsd_with_exported_rcsb_matrix_angstrom": 3.110106297356013,
+  "same_position_ca_rmsd_after_jce_angstrom": 4.811479638405415,
+  "rosettafold2_mean_plddt": 77.3392,
+  "alphafold2_mean_plddt": 82.2967,
+  "rosettafold2_plddt_min_max": [
+    33.84,
+    90.33
+  ],
+  "alphafold2_plddt_min_max": [
+    46.5,
+    93.0
+  ],
+  "same_position_ca_distances_by_region": {
+    "1-20": {
+      "mean": 5.341631489159261,
+      "max": 9.392506449485795
+    },
+    "21-40": {
+      "mean": 3.6553936660232145,
+      "max": 6.546011180158093
+    },
+    "41-60": {
+      "mean": 1.5631695408706487,
+      "max": 2.791316212461207
+    },
+    "61-80": {
+      "mean": 0.8921212033916929,
+      "max": 1.6382350671547399
+    },
+    "81-100": {
+      "mean": 6.312868790075724,
+      "max": 14.85455836388943
+    }
+  }
+}

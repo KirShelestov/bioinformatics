@@ -1,0 +1,28 @@
+{
+  "query": {
+    "options": {
+      "return_sequence_data": true
+    },
+    "context": {
+      "mode": "pairwise",
+      "method": {
+        "name": "ce"
+      },
+      "structures": [
+        {
+          "selection": {
+            "asym_id": "A"
+          },
+          "format": "pdb"
+        },
+        {
+          "selection": {
+            "asym_id": "A"
+          },
+          "format": "pdb"
+        }
+      ]
+    }
+  },
+  "files": []
+}

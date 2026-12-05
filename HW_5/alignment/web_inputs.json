@@ -1,0 +1,38 @@
+{
+  "query": {
+    "options": {
+      "return_sequence_data": true
+    },
+    "context": {
+      "mode": "pairwise",
+      "method": {
+        "name": "ce"
+      },
+      "structures": [
+        {
+          "selection": {
+            "asym_id": "A"
+          },
+          "format": "pdb"
+        },
+        {
+          "selection": {
+            "asym_id": "A"
+          },
+          "format": "pdb"
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "name": "RoseTTAFold2.pdb",
+      "size": 111555
+    },
+    {
+      "name": "AlphaFold2.pdb",
+      "size": 67068
+    }
+  ],
+  "compareEnabled": true
+}

@@ -1,0 +1,4 @@
+Inputs: {"query": {"options": {"return_sequence_data": true}, "context": {"mode": "pairwise", "method": {"name": "ce"}, "structures": [{"selection": {"asym_id": "A"}, "format": "pdb"}, {"selection": {"asym_id": "A"}, "format": "pdb"}]}}, "files": [{"name": "RoseTTAFold2.pdb", "size": 111555}, {"name": "AlphaFold2.pdb", "size": 67068}], "compareEnabled": true}
+Web status: loading
+Web status: ready
+Saved complete web result: {'uuid': 'f524ccb2-5598-489f-bb3e-51b9bce06543', 'status': 'COMPLETE'}

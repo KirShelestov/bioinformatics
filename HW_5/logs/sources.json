@@ -1,0 +1,29 @@
+{
+  "completed_at_utc": "2026-12-05T07:50:57.980362+00:00",
+  "prediction_runtime": "Google Colab GPU",
+  "notebook_urls": [
+    "https://colab.research.google.com/github/sokrypton/ColabFold/blob/main/RoseTTAFold2.ipynb",
+    "https://colab.research.google.com/github/sokrypton/ColabFold/blob/main/AlphaFold2.ipynb"
+  ],
+  "executed_colab_urls": {
+    "RoseTTAFold2": "https://colab.research.google.com/drive/1BYL0lwQLSlRnFIG1b_yjRApbr8V6LB_x",
+    "AlphaFold2": "https://colab.research.google.com/drive/1jJ70hYp8Drn3EefwFgzTAnvvPhknNn-D"
+  },
+  "alphafold2_colabfold_version": "1.6.3",
+  "alphafold2_colabfold_commit": "eb061aa6706959fdffe15e86d27ca08083d6ed8d",
+  "msa_server": "https://api.colabfold.com",
+  "msa_mode": "mmseqs2_uniref_env",
+  "selected_models": {
+    "RoseTTAFold2": "rf2_seed0_00_pred.pdb",
+    "AlphaFold2": "unrelaxed_rank_001_alphafold2_ptm_model_4_seed_000"
+  },
+  "notebook_copy_edits": [
+    "Removed one empty code cell from RoseTTAFold2 copy",
+    "Restored original template comments in AlphaFold2 copy; calculation code and saved outputs preserved"
+  ],
+  "rcsb_web_ticket": "f524ccb2-5598-489f-bb3e-51b9bce06543",
+  "pdb_sha256": {
+    "RoseTTAFold2": "87b010102131e48bccfd80fee6d9d50e240fab14bacfe5187ea7655be98c704f",
+    "AlphaFold2": "2dfdda34178b081548691709756b923bb935070be2822518f66c36153e4c7280"
+  }
+}

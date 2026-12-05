@@ -1,0 +1,22 @@
+{
+  "RoseTTAFold2": {
+    "chain": "A",
+    "ca_count": 100,
+    "color_rgb": [
+      0.9610000252723694,
+      0.6200000047683716,
+      0.0430000014603138
+    ],
+    "max_coordinate_deviation_angstrom": 1.7700195300562882e-06
+  },
+  "AlphaFold2": {
+    "chain": "B",
+    "ca_count": 100,
+    "color_rgb": [
+      0.14499999582767487,
+      0.3880000114440918,
+      0.921999990940094
+    ],
+    "max_coordinate_deviation_angstrom": 1.7089843780127012e-06
+  }
+}

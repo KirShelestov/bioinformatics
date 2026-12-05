@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-05T07:53:36.112823+00:00",
+  "prediction_runtime": "Google Colab GPU",
+  "executed_notebooks_valid": true,
+  "notebook_error_outputs": 0,
+  "alphafold2_restored_comments_preserve_ast": true,
+  "pdb_ca_counts": [
+    100,
+    100
+  ],
+  "zip_integrity": "passed",
+  "readme_links": "passed",
+  "alignment_pairs": 88,
+  "jce_reported_rmsd": 3.11,
+  "optimal_rmsd": 3.105640175145424,
+  "rcsb_matrix_rmsd": 3.110106297356013,
+  "pymol_session_reopened_and_checked": true,
+  "pdf_pages": 2,
+  "pdf_visually_reviewed": true
+}
